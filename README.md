@@ -17,6 +17,11 @@ This project implements the producer-consumer problem using POSIX shared memory 
 
 ## How to Run
 
+### Run
+./producer 35  
+./consumer  
+./pipes  
+
 ### Compile
 ```bash
 gcc Collatz-Producer.c -o producer
